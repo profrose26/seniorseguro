@@ -9,11 +9,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-
- </head>
+</head>
 <body>
 
-  <!-- CONTROLES DE MODO VISUAL E TAMANHO -->
+  <!-- CONTROLES DE MODO VISUAL E TAMANHO (CSS PURE CONTROLS) -->
   <input type="radio" name="theme-option" id="theme-light" class="controle-estado" checked>
   <input type="radio" name="theme-option" id="theme-dark" class="controle-estado">
   <input type="radio" name="theme-option" id="theme-contrast" class="controle-estado">
@@ -29,7 +28,7 @@
   <input type="radio" name="tab-option" id="tab-ajuda" class="controle-estado">
 
   <!-- ========================================================================= -->
-  <!-- INÍCIO DO ESTRUTURAL HTML (Se for separar localmente, salve como index.html)-->
+  <!-- 1. ESTRUTURA HTML DO APLICATIVO                                           -->
   <!-- ========================================================================= -->
   <div class="envoltorio-app">
     
@@ -151,28 +150,28 @@
         </div>
 
         <div class="grade-cartoes">
-          <article class="cartao" style="border-left: 6px solid var(--cor-primaria);">
+          <article class="cartao cartao-destaque-borda">
             <h3 class="titulo-cartao">1. A Lei Geral de Proteção de Dados (LGPD)</h3>
             <p class="corpo-cartao">
               <strong>Seus dados são seus.</strong> Nenhuma empresa pode vender ou usar seu nome, CPF ou telefone sem a sua permissão clara. Você tem o direito de exigir que uma empresa apague suas informações dos sistemas dela a qualquer momento.
             </p>
           </article>
 
-          <article class="cartao" style="border-left: 6px solid var(--cor-primaria);">
+          <article class="cartao cartao-destaque-borda">
             <h3 class="titulo-cartao">2. Estatuto do Idoso no Ambiente Digital</h3>
             <p class="corpo-cartao">
               A lei garante atendimento prioritário à pessoa idosa. Em caso de fraudes bancárias ou problemas de consumo online, os bancos e delegacias devem priorizar o seu atendimento e a resolução do seu caso.
             </p>
           </article>
 
-          <article class="cartao" style="border-left: 6px solid var(--cor-primaria);">
+          <article class="cartao cartao-destaque-borda">
             <h3 class="titulo-cartao">3. Direito de Arrependimento (CDC)</h3>
             <p class="corpo-cartao">
               Fez uma compra pela internet e se arrependeu? Pelo Código de Defesa do Consumidor, <strong>você tem até 7 dias</strong> (após receber o produto) para devolver a mercadoria e receber seu dinheiro de volta, sem precisar justificar o motivo.
             </p>
           </article>
 
-          <article class="cartao" style="border-left: 6px solid var(--cor-primaria);">
+          <article class="cartao cartao-destaque-borda">
             <h3 class="titulo-cartao">4. Responsabilidade dos Bancos</h3>
             <p class="corpo-cartao">
               A justiça entende que os bancos devem garantir a segurança das contas. Se um golpista conseguir fazer um empréstimo no seu nome por falha de segurança do aplicativo do banco, a instituição financeira pode ser obrigada a cancelar a dívida.
@@ -193,27 +192,27 @@
           <p>Os primeiros 30 minutos são os mais importantes para tentar bloquear o dinheiro.</p>
         </div>
 
-        <div class="grade-cartoes" style="margin-bottom: 30px;">
-          <div class="cartao" style="border-left: 6px solid var(--alerta-perigo);">
-            <span class="etiqueta-cartao" style="color: var(--alerta-perigo);">Passo 1</span>
+        <div class="grade-cartoes espacamento-baixo">
+          <div class="cartao cartao-perigo-borda">
+            <span class="etiqueta-cartao etiqueta-perigo">Passo 1</span>
             <h3 class="titulo-cartao">Avise seu Banco Imediatamente</h3>
             <p class="corpo-cartao">Ligue para o banco usando o telefone impresso atrás do seu cartão físico. Peça o bloqueio de transferências, cartões e informe a fraude.</p>
           </div>
 
-          <div class="cartao" style="border-left: 6px solid var(--alerta-perigo);">
-            <span class="etiqueta-cartao" style="color: var(--alerta-perigo);">Passo 2</span>
+          <div class="cartao cartao-perigo-borda">
+            <span class="etiqueta-cartao etiqueta-perigo">Passo 2</span>
             <h3 class="titulo-cartao">Faça o Boletim de Ocorrência (B.O.)</h3>
             <p class="corpo-cartao">Isso é prova de que você foi vítima de crime. Pode ser feito de forma online pela Delegacia Eletrônica do seu estado ou indo presencialmente à delegacia.</p>
           </div>
 
-          <div class="cartao" style="border-left: 6px solid var(--alerta-perigo);">
-            <span class="etiqueta-cartao" style="color: var(--alerta-perigo);">Passo 3</span>
+          <div class="cartao cartao-perigo-borda">
+            <span class="etiqueta-cartao etiqueta-perigo">Passo 3</span>
             <h3 class="titulo-cartao">Avise Amigos e Familiares</h3>
             <p class="corpo-cartao">Se seu celular ou WhatsApp foi hackeado, peça para alguém próximo avisar todos os seus contatos que estão tentando pedir dinheiro no seu nome.</p>
           </div>
         </div>
 
-        <h3 style="font-size: var(--fonte-maior); margin-bottom: 15px;">Telefones Úteis:</h3>
+        <h3 class="subtitulo-telefones">Telefones Úteis:</h3>
         <div class="contatos-sos">
           <div class="cartao-contato-sos">
             <h4>Polícia Militar</h4>
@@ -230,15 +229,9 @@
 
     </main>
 
-    <!-- RODAPÉ -->
-    <footer class="rodape" style="text-align: center; padding: 20px; border-top: 2px solid var(--cor-borda); color: var(--texto-secundario); margin-top: 40px;">
+    <!-- RODAPÉ DA PÁGINA -->
+    <footer class="rodape">
       <p><strong>Sênior Seguro</strong> - Educação e Segurança Digital Acessível.</p>
     </footer>
 
   </div>
-  <!-- ========================================================================= -->
-  <!-- FIM DO ESTRUTURAL HTML                                                    -->
-  <!-- ========================================================================= -->
-
-</body>
-</html>
