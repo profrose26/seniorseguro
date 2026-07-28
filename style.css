@@ -1,10 +1,5 @@
- <!-- ========================================================================= -->
-  <!-- INÍCIO DO CÓDIGO CSS (Se for separar localmente, salve como: style.css)   -->
-  <!-- Para conectar no HTML externo, use: <link rel="stylesheet" href="style.css"> -->
-  <!-- ========================================================================= -->
-  <style>
+  /* VARIÁVEIS DE ESTILO E TEMAS (MODO CLARO PADRÃO) */
     :root {
-      /* Paleta Padrão (Modo Claro) */
       --bg-principal: #f4f7fb;
       --bg-cartao: #ffffff;
       --bg-cartao-alt: #eef2f8;
@@ -27,7 +22,7 @@
       --sombra-m: 0 4px 14px rgba(0,0,0,0.1);
       --sombra-g: 0 8px 24px rgba(0,0,0,0.12);
       
-      /* Escala de Fonte Acessível */
+      /* Escala de Tipografia Acessível */
       --escala-fonte: 1;
       --fonte-base: calc(18px * var(--escala-fonte));
       --fonte-grande: calc(22px * var(--escala-fonte));
@@ -75,7 +70,7 @@
       --cor-borda: #ffff00;
     }
 
-    /* AJUSTE DE TAMANHO DE FONTE */
+    /* AJUSTES DE TAMANHO DE FONTE DINÂMICOS */
     #size-medium:checked ~ .envoltorio-app { --escala-fonte: 1.15; }
     #size-large:checked ~ .envoltorio-app { --escala-fonte: 1.35; }
 
@@ -95,6 +90,7 @@
       padding-bottom: 60px;
     }
 
+    /* BARRA DE ACESSIBILIDADE */
     .barra-acessibilidade {
       background-color: #1e293b; color: #ffffff; padding: 12px 20px;
       display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;
@@ -125,6 +121,7 @@
       background-color: #ffff00; color: #000000; border-color: #ffffff;
     }
 
+    /* CABEÇALHO E BANNER DE DESTAQUE */
     .cabecalho { background-color: var(--bg-cabecalho); color: var(--texto-cabecalho); padding: 25px 20px; text-align: center; }
     .conteudo-cabecalho { max-width: 1100px; margin: 0 auto; }
     .cabecalho h1 { font-size: var(--fonte-titulo); font-weight: 800; }
@@ -170,6 +167,7 @@
       border-color: #ffffff; color: #ffffff;
     }
 
+    /* NAVEGAÇÃO DE ABAS */
     .navegacao-abas {
       background-color: var(--bg-cartao);
       border-bottom: 2px solid var(--cor-borda);
@@ -186,7 +184,7 @@
     }
     .item-navegacao:hover { color: var(--cor-primaria); background-color: rgba(2, 132, 199, 0.05); }
 
-    /* CONTROLE DAS ABAS ATIVAS */
+    /* CONTROLE DAS ABAS ATIVAS VIA CSS RADIO */
     #tab-dicas:checked ~ .envoltorio-app .aba-dicas,
     #tab-golpes:checked ~ .envoltorio-app .aba-golpes,
     #tab-direitos:checked ~ .envoltorio-app .aba-direitos,
@@ -206,6 +204,7 @@
       display: block;
     }
 
+    /* SEÇÕES E CARTOES */
     .cabecalho-secao { margin-bottom: 25px; padding-bottom: 15px; border-bottom: 3px solid var(--cor-borda); }
     .cabecalho-secao h2 { font-size: var(--fonte-titulo); color: var(--texto-principal); display: flex; align-items: center; gap: 12px; }
     .cabecalho-secao p { font-size: var(--fonte-grande); color: var(--texto-secundario); margin-top: 6px; }
@@ -216,14 +215,19 @@
       padding: 26px; box-shadow: var(--sombra-p); display: flex; flex-direction: column; gap: 16px;
     }
     .cartao:hover { transform: translateY(-3px); box-shadow: var(--sombra-m); border-color: var(--cor-primaria); }
+    .cartao-destaque-borda { border-left: 6px solid var(--cor-primaria); }
+    .cartao-perigo-borda { border-left: 6px solid var(--alerta-perigo); }
+
     .etiqueta-cartao {
       display: inline-flex; align-items: center; gap: 6px; background-color: var(--bg-cartao-alt);
       color: var(--cor-primaria); font-weight: 700; padding: 6px 14px; border-radius: 20px; font-size: 0.9em; width: fit-content;
     }
+    .etiqueta-perigo { color: var(--alerta-perigo); }
+
     .titulo-cartao { font-size: var(--fonte-maior); font-weight: 700; color: var(--texto-principal); line-height: 1.3; }
     .corpo-cartao { font-size: var(--fonte-base); color: var(--texto-secundario); }
 
-    /* Sanfonas para a seção de Golpes */
+    /* SANFONAS (DETAILS/SUMMARY) */
     details.sanfona-golpe { background-color: var(--bg-cartao); border: 2px solid var(--cor-borda); border-radius: 14px; margin-bottom: 18px; overflow: hidden; box-shadow: var(--sombra-p); }
     details.sanfona-golpe summary {
       padding: 20px; font-size: var(--fonte-maior); font-weight: 700; cursor: pointer; color: var(--texto-principal);
@@ -237,20 +241,28 @@
     
     .banner-alerta { background-color: var(--alerta-perigo-bg); border: 2px solid var(--alerta-perigo); color: var(--texto-principal); padding: 16px; border-radius: 10px; margin-bottom: 16px; font-weight: 600; }
 
-    /* Seção SOS */
+    /* SEÇÃO SOS E CONTATOS */
     .banner-sos { background-color: var(--alerta-perigo-bg); border: 3px solid var(--alerta-perigo); border-radius: 16px; padding: 30px; text-align: center; margin-bottom: 30px; }
     .banner-sos h3 { font-size: var(--fonte-titulo); color: var(--alerta-perigo); margin-bottom: 10px; }
+    .espacamento-baixo { margin-bottom: 30px; }
+    .subtitulo-telefones { font-size: var(--fonte-maior); margin-bottom: 15px; }
+
     .contatos-sos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
     .cartao-contato-sos { background-color: var(--bg-cartao); border: 2px solid var(--cor-borda); border-radius: 12px; padding: 20px; }
     .numero-sos { font-size: 1.4rem; font-weight: 800; color: var(--alerta-perigo); margin: 8px 0; display: block; }
 
+    .rodape { text-align: center; padding: 20px; border-top: 2px solid var(--cor-borda); color: var(--texto-secundario); margin-top: 40px; }
+
     :focus-visible { outline: 4px solid var(--cor-primaria); outline-offset: 2px; }
+
+    /* RESPONSIVIDADE */
     @media (max-width: 768px) {
       .barra-acessibilidade { flex-direction: column; align-items: stretch; }
       .grupo-acessibilidade { justify-content: space-between; }
       .banner-destaque { margin: 15px; padding: 20px; }
       .botao-ajuda-banner { width: 100%; justify-content: center; }
     }
+  </style>
 
-    </head>
-<body>
+</body>
+</html>
